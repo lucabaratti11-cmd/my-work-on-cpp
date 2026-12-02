@@ -48,7 +48,7 @@ int main() {
     }
     else if (input_1 == "4") // sequenza di if, else if, else per ricevere l'input desiderato
     {
-        std::cout << "calcolando gli interessi del 2% il saldo ammonta a " << (saldo * 2 / 100) + saldo << "$"; // calcolo il nuovo saldo
+        std::cout << "calcolando gli interessi del 2% il saldo ammonta a " << (saldo * INTERESSE / 100) + saldo << "$"; // calcolo il nuovo saldo
     }
     else {std::cout << "operazione non valida";} // sequenza di if, else if, else per ricevere l'input desiderato
     
